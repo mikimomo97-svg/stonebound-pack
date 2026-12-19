@@ -1366,11 +1366,6 @@ hash = "f2e27a8135402df1cf37916683552d9ffe5b5bab37d13cdf58e9e8b6a0e21cc5"
 metafile = true
 
 [[files]]
-file = "mods/auto-pickup-filter.pw.toml"
-hash = "b6c3b4f60975137634ae92d101a9fc12aeaceea5fce5497819988eff44061439"
-metafile = true
-
-[[files]]
 file = "mods/badoptimizations.pw.toml"
 hash = "08d86af938e0f5ab94af2b8eb032ce60f8658d0bdcd8f47a3954c6580685c0b8"
 metafile = true
@@ -1873,11 +1868,6 @@ metafile = true
 [[files]]
 file = "mods/mss-moogs-soaring-structures.pw.toml"
 hash = "4f77015c44bbe02d09caf350032a62b576af103edc0efa56bee2868fc2639eb4"
-metafile = true
-
-[[files]]
-file = "mods/multi-arrow-effects.pw.toml"
-hash = "6484b7de820913dc724a72fd086afddb5042e84ac78a3d9e148c81af09a01cd3"
 metafile = true
 
 [[files]]
