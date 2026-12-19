@@ -1471,6 +1471,11 @@ hash = "430d0ebb018edf74670f7a2aafb5c02b9907cddfd726dd47ec406b534618c955"
 metafile = true
 
 [[files]]
+file = "mods/codxlib.pw.toml"
+hash = "f8d1c3fcce700ef7429a0e02501b83c52b7ec5f845131ff831510e2171b32d2d"
+metafile = true
+
+[[files]]
 file = "mods/collective.pw.toml"
 hash = "b2a715f30c89ce0f38e81de2a66e1887b1c0e21d10259116f3d56ae33b3ee703"
 metafile = true
