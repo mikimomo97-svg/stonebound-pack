@@ -1,0 +1,13 @@
+name = "Custom Nether Portal"
+filename = "Custom Nether Portals - Neoforge - MC 26.1.2- 2.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/2OCozLqc/versions/jPCVSCnc/Custom%20Nether%20Portals%20-%20Neoforge%20-%20MC%2026.1.2-%202.0.0.jar"
+hash-format = "sha512"
+hash = "d5e2caafe48a1069edf996cf77273808b356cf4cc825e27712ae59052e9c0676f29371d26fa23f8b519fc2ee9303951a3b57ed7ad96982d40fde04ab723703ad"
+
+[update]
+[update.modrinth]
+mod-id = "2OCozLqc"
+version = "jPCVSCnc"

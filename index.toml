@@ -1367,7 +1367,7 @@ metafile = true
 
 [[files]]
 file = "mods/auto-pickup-filter.pw.toml"
-hash = "14bb9eae64ba64c8c47e29a2440075683ca2581fd5ce90510612350619e6b436"
+hash = "b6c3b4f60975137634ae92d101a9fc12aeaceea5fce5497819988eff44061439"
 metafile = true
 
 [[files]]
@@ -1403,11 +1403,6 @@ metafile = true
 [[files]]
 file = "mods/better-fps-render-distance.pw.toml"
 hash = "b762647f9a8d3c0262af89409019f0cd7526b3a6f645560a902bd2bfbbebab3e"
-metafile = true
-
-[[files]]
-file = "mods/better-item-despawn.pw.toml"
-hash = "665cb9851f09a39f6d551f912f2db5cbde5091f90af75858c1ef219c1b55210e"
 metafile = true
 
 [[files]]
@@ -1476,11 +1471,6 @@ hash = "430d0ebb018edf74670f7a2aafb5c02b9907cddfd726dd47ec406b534618c955"
 metafile = true
 
 [[files]]
-file = "mods/codxlib.pw.toml"
-hash = "f8d1c3fcce700ef7429a0e02501b83c52b7ec5f845131ff831510e2171b32d2d"
-metafile = true
-
-[[files]]
 file = "mods/collective.pw.toml"
 hash = "b2a715f30c89ce0f38e81de2a66e1887b1c0e21d10259116f3d56ae33b3ee703"
 metafile = true
@@ -1541,8 +1531,8 @@ hash = "8598f6390512b1f4484fc2ac8762db3ab0f6c07a6967bee08d59ea7fd514346f"
 metafile = true
 
 [[files]]
-file = "mods/custom-nether-portals.pw.toml"
-hash = "a41bed1fd967d21e37f29c3b1245314dfce87d25283f2b9694de8fef8882d860"
+file = "mods/custom-nether-portal.pw.toml"
+hash = "47903cd9733f5eadfb954c17c6659e52370c58f7eadad48a4175ddaeec982a2c"
 metafile = true
 
 [[files]]
@@ -1756,11 +1746,6 @@ hash = "36c1fd3cee058f1e2fbceb2f45f30be2b763a74b73125dfa408d4b8bde410666"
 metafile = true
 
 [[files]]
-file = "mods/locked-slots-improved.pw.toml"
-hash = "74e12687edc867fd6982db4c8ae4eb0396d92812bf4cf4a8353cfd535788cc45"
-metafile = true
-
-[[files]]
 file = "mods/lootr.pw.toml"
 hash = "9cf731291dcb08804960c86b443af7251ef228ed4609a1087d77b28135cc06ab"
 metafile = true
@@ -1887,7 +1872,7 @@ metafile = true
 
 [[files]]
 file = "mods/multi-arrow-effects.pw.toml"
-hash = "6b392015c8902b1d1b6eca3d985a8230ade6689e455a2e37f1ae1e5bfd031bd7"
+hash = "6484b7de820913dc724a72fd086afddb5042e84ac78a3d9e148c81af09a01cd3"
 metafile = true
 
 [[files]]
@@ -1903,11 +1888,6 @@ metafile = true
 [[files]]
 file = "mods/nightlib.pw.toml"
 hash = "84ab1c198e56b9e70ff94211096595a53b615d791c53355f1cf4c3b9a02f442c"
-metafile = true
-
-[[files]]
-file = "mods/not-enough-animations.pw.toml"
-hash = "d2b89085f7dd19d6f074f132a5eeb236d9131888c8f7e40c7a14824b7daf3909"
 metafile = true
 
 [[files]]
@@ -1981,11 +1961,6 @@ hash = "4f8475c86f64475179c0572c6486ede3f93d570e236b4d76ef22653c5d3e9fc5"
 metafile = true
 
 [[files]]
-file = "mods/skin-layers-3d.pw.toml"
-hash = "da4b075c93bac46709376ef33ecc8b777525788ddd92e25d1dfa8bc9c1f91a47"
-metafile = true
-
-[[files]]
 file = "mods/smart-item-magnet.pw.toml"
 hash = "0e4459263502ed08ebcbb2ccb7c9ab93a7fd505d8830e131e8419b5e37b167ca"
 metafile = true
@@ -2037,7 +2012,7 @@ metafile = true
 
 [[files]]
 file = "mods/structory.pw.toml"
-hash = "cea263ebc99c632ecda66dd350fb7e4eaf3a586f3f09f2a9be8943bc6f5d84c2"
+hash = "eaec78a5dd37404a381ba7cdf378a5cf018a80e50e39b7b3d9b8bd1589e231a2"
 metafile = true
 
 [[files]]
