@@ -597,6 +597,26 @@ file = "config/fallingleaves-client.toml"
 hash = "abe28502f403f2a466fd1bdb9f33767e3ac9ab600d7ad65b6ef0c9f2e21baae4"
 
 [[files]]
+file = "config/fancymenu/assets/Stonebound/MP.jpg"
+hash = "cea32c988ab983b7ac71a97a0457d78b0360e8a0c619aa115a4bba29cf8118cf"
+
+[[files]]
+file = "config/fancymenu/assets/Stonebound/Options.jpg"
+hash = "f9b58a33d29d5485fd0e4310c599a3deddc25017c1bb87be9d669a916005848f"
+
+[[files]]
+file = "config/fancymenu/assets/Stonebound/Quit.jpg"
+hash = "d819d89eb5458479e44e97f1fd8919d3c8b0aadb6804bf333b2920d3dfed0748"
+
+[[files]]
+file = "config/fancymenu/assets/Stonebound/SP.jpg"
+hash = "1744709c304c122d08a83710cf22bd1a2dfd4b07d39a44c4a4d683ffd79e23ed"
+
+[[files]]
+file = "config/fancymenu/assets/Stonebound/stonebound-title.png"
+hash = "0430578a14c8432c9c63141190769f45897bd5a8c83f030952bf1a0f0ce3ba82"
+
+[[files]]
 file = "config/fancymenu/assets/bg.png"
 hash = "6826a993bba998b79ccdd2bd37648a63c28b98552fa2293222bf6af43feb9f91"
 
@@ -653,6 +673,22 @@ file = "config/fancymenu/assets/singleplayerh.png"
 hash = "c53d19011afa8e53eeb4df2486421d46fc802bde7da37875be677d6664bdb2da"
 
 [[files]]
+file = "config/fancymenu/assets/stonebound-bg.jpg"
+hash = "2130f32c8286e69dca557227688bd065257a487de7f18f5198103fb01dfd1bc0"
+
+[[files]]
+file = "config/fancymenu/assets/stonebound-bg2.jpg"
+hash = "33a4fb28169501868aae8f820ec58b1b1296e3e77156cd3020c07cdca0e97ddc"
+
+[[files]]
+file = "config/fancymenu/assets/stonebound-mods.jpg"
+hash = "8b7b1e72e3c8ef5fa90ff6d546a1c0b80734c9af086dc89b1c592b72959378ee"
+
+[[files]]
+file = "config/fancymenu/assets/stonebound-title.png"
+hash = "0430578a14c8432c9c63141190769f45897bd5a8c83f030952bf1a0f0ce3ba82"
+
+[[files]]
 file = "config/fancymenu/assets/title.png"
 hash = "152c8459a28bdb58c36513568ec5e15a340c3dc8b6c4a63464a950850fd8902a"
 
@@ -669,8 +705,8 @@ file = "config/fancymenu/customizablemenus.txt"
 hash = "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
 
 [[files]]
-file = "config/fancymenu/customization/bestvanillaworld_layout.txt"
-hash = "19c4fee1f3bdff5180d9b0ad7aba18291b59bb569873cd2ed3e2f5d45117ad99"
+file = "config/fancymenu/customization/stonebound_layout.txt"
+hash = "2476b7bf14874924f6de957d7dbce54076f3857bc2401586a783841a674bd33a"
 
 [[files]]
 file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
