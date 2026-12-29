@@ -1,6 +1,6 @@
 name = "Falling Leaves (NeoForge/Forge)"
 filename = "fallingleaves-26.1.2-3.1.0-beta.jar"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"
