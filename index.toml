@@ -2112,6 +2112,11 @@ hash = "0cd75ffafb20ec9048044e337b8c1720ee471a426c4dc6c389ba9a5765052bae"
 metafile = true
 
 [[files]]
+file = "mods/worldedit.pw.toml"
+hash = "01bfc2d3ac1379be4a6c57a16ed7a5ce0f94a3c0561556e42a32202a41cd5784"
+metafile = true
+
+[[files]]
 file = "mods/xp-tome.pw.toml"
 hash = "3a0005275f8d4d4c18638f4a0432db83948b2f990786affd9e1d09402a1cafbc"
 metafile = true
